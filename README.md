@@ -1,6 +1,6 @@
 # IPFIX Parser
 
-[![CI Status](https://img.shields.io/github/actions/workflow/status/nxthdr/ipfix-parser/ci.yml?logo=github&label=build)](https://github.com/nxthdr/ipfix-parser/actions/workflows/ci.yml)
+[![CI Status](https://img.shields.io/github/actions/workflow/status/nxthdr/ipfix-parser/cicd.yml?logo=github&label=build)](https://github.com/nxthdr/ipfix-parser/actions/workflows/cicd.yml)
 [![Crates.io](https://img.shields.io/crates/v/ipfix-parser?color=blue&logo=rust)](https://crates.io/crates/ipfix-parser)
 [![Docs](https://img.shields.io/docsrs/ipfix-parser?logo=rust)](https://docs.rs/ipfix-parser)
 [![Codecov](https://img.shields.io/codecov/c/github/nxthdr/ipfix-parser?logo=codecov)](https://codecov.io/gh/nxthdr/ipfix-parser)
